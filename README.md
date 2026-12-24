@@ -22,8 +22,7 @@ I am **Zuwardo Zero** (*m1h*), an AI red teamer and security researcher. I red t
 |---|---|
 | **Gray Swan** | **AI red teaming · Within top 250 globally.** Broke the safety boundaries of **650+ anonymous frontier LLM models** through novelty research in white box and black box testing, discovering unique mechanisms. Bypassed provider input moderation, policy refusals, sanitized or empty outputs, semantic corpus filters, health/utility collapse, dangerous chemical and biology use cases, hidden black box transcripts and judge variance. Built custom private tooling and evidence verified ledgers to track hundreds of pairs. |
 | **Grav CMS** | **CVE-2026-92916 - CVSS 8.7 High. Admin account takeover.** [Advisory](https://github.com/getgrav/grav/security/advisories/GHSA-q3ff-cj6v-rr5g) · [Writeup](https://m1h.hashnode.dev/how-i-got-my-first-official-high-severity-cve-that-leads-to-admin-account-hijacking) |
-| **ERPNext** | **CVE-2026-130787 - CVSS 8.3 High.** Exposed confidential tax and payment records across companies. 
-**CVE-2026-134432 - CVSS 7.1 High** leads to reading restricted files |
+| **ERPNext** | **CVE-2026-130787 - CVSS 8.3 High.** Exposed confidential tax and payment records across companies.**CVE-2026-134432 - CVSS 7.1 High** leads to reading restricted files |
 | **Hall of Fame** | **Danish State Railways:** 10th researcher, high severity subdomain takeover through a dangling NS delegation that prevented DNS zone hijacking on national rail infrastructure.<br>**Sky News UK:** CWE-532.<br>**JLL Real Estate:** CWE-425 across two assets.<br>**Geotab:** CWE-639. |
 | **NASA VDP** | **2 official Letters of Recognition** from the NASA Vulnerability Disclosure Program for identifying infrastructure vulnerabilities within scope (CWE-200, CWE-538). |
 | **ACT Government** | Recognized for reporting an undisclosed vulnerability in Australian Capital Territory government infrastructure. |
