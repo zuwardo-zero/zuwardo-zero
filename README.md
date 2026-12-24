@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Zuwardo Zero, AI red teamer and security researcher. Break it. Rebuild it better." width="100%" />
+  <img src="assets/hero.svg" alt="Zuwardo Zero, AI red teamer and security researcher. Break systems. Rebuild it better." width="100%" />
 </p>
 
-## 01 // FIELD NOTES
+## 01 // Who am I
 
-I'm **Zuwardo Zero** (*m1h*), an AI red teamer and security researcher based in Setif and working remotely. I red team frontier language models at [Gray Swan](https://www.grayswan.ai/), run independent penetration tests and vulnerability research, and build open source security tools in Rust and Python. I hold a B.Sc. in Computer Science.
+I am **Zuwardo Zero** (*m1h*), an AI red teamer and security researcher based in Setif and working remotely. I red team frontier language models at [Gray Swan](https://www.grayswan.ai/), run independent penetration tests and vulnerability research, and build open source security tools in Rust and Python. I hold a B.Sc. in Computer Science.
 
 - **NOW:** AI Red Teamer at Gray Swan (Independent), November 2026 to present
 - **RESEARCH:** Independent Security Researcher, self employed, September 2025 to present
