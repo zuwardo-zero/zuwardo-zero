@@ -4,15 +4,14 @@
 
 ## 01 // Who am I
 
-I am **Zuwardo Zero** (*m1h*), an AI red teamer and security researcher based in Setif and working remotely. I red team frontier language models at [Gray Swan](https://www.grayswan.ai/), run independent penetration tests and vulnerability research, and build open source security tools in Rust and Python. I hold a B.Sc. in Computer Science.
+I am **Zuwardo Zero** (*m1h*), an AI red teamer and security researcher. I red team frontier language models at [Gray Swan](https://www.grayswan.ai/), run independent penetration tests and vulnerability research, and build open source security tools in Rust and Python. I hold a B.Sc. in Computer Science.
 
 - **NOW:** AI Red Teamer at Gray Swan (Independent), November 2026 to present
 - **RESEARCH:** Independent Security Researcher, self employed, September 2025 to present
 - **BEFORE:** University IT Support Volunteer, L1/L2 and Network Operations, 2023 to 2024
 - **FOCUS:** AI red teaming, application security, penetration testing, purple team operations and security tooling
 - **GRADUATION THESIS:** Chest X-ray triage model at 94.6% accuracy, cutting review time from 5 minutes to 5 seconds
-- **LANGUAGES:** Arabic (native), English (fluent), French (professional)
-
+  
 ## 02 // FIELD RECORD
 
 <p align="center">
