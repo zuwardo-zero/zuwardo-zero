@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 380" width="420" height="380" role="img" aria-labelledby="title desc">
-<title id="title">Shadow MCP — AI agent and MCP security auditor</title>
+<title id="title">Shadow MCP / AI agent and MCP security auditor</title>
 <desc id="desc">Electric blue editorial project card for Shadow MCP, an offline Python security auditor for AI agents and MCP servers: every agent on the box, scored. Under one second discovery, 6 risk domains.</desc>
 <defs>
 <clipPath id="cardClip2"><rect width="420" height="380" rx="18"/></clipPath>
