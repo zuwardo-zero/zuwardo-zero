@@ -3,7 +3,7 @@
 </p>
 
 ## 01 // Who am I
-
+gbf-proof-MU-sqh8UvGhUDF-G1TcHZZOpgHPm5l-c
 I am **Zuwardo Zero** (*m1h*), an AI red teamer and security researcher. I red team frontier language models at [Gray Swan](https://www.grayswan.ai/), run independent penetration tests and vulnerability research, and build open source security tools in Rust and Python. I hold a B.Sc. in Computer Science.
 
 - **NOW:** AI Red Teamer at Gray Swan (Independent), November 2026 to present
