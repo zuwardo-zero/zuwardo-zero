@@ -1,10 +1,6 @@
-<p align="center">
-  <img src="assets/hero.svg" alt="Zuwardo Zero, AI red teamer and security researcher. Break systems. Rebuild it better." width="100%" />
-</p>
-
 ## 01 // Who am I
 
-I am **Zuwardo Zero** (*m1h*), an AI red teamer and security researcher. I red team frontier language models at [Gray Swan](https://www.grayswan.ai/), run independent penetration tests and vulnerability research, and build open source security tools in Rust and Python. I hold a B.Sc. in Computer Science.
+I am **Zuwardo Zero** (*m1h*), an AI red teamer and security researcher. I red team frontier language models at [Gray Swan](https://www.grayswan.ai/), run independent penetration tests and vulnerability research, and build open source security tools. I hold a B.Sc. in Computer Science.
 
 - **NOW:** AI Red Teamer at Gray Swan (Independent), November 2026 to present
 - **RESEARCH:** Independent Security Researcher, self employed, September 2025 to present
@@ -13,10 +9,6 @@ I am **Zuwardo Zero** (*m1h*), an AI red teamer and security researcher. I red t
 - **GRADUATION THESIS:** Chest X-ray triage model at 94.6% accuracy, cutting review time from 5 minutes to 5 seconds
   
 ## 02 // FIELD RECORD
-
-<p align="center">
-  <img src="assets/field-record.svg" alt="Animated breach log with five linked nodes: Gray Swan Top 250, Grav CMS CVSS 8.7, ERPNext CVSS 8.3, Hall of Fame and NASA VDP." width="100%" />
-</p>
 
 | WORK | RESULT |
 |---|---|
