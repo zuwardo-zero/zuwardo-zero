@@ -42,5 +42,4 @@ I am **Zuwardo Zero** (*m1h*), an AI red teamer and security researcher. I red t
   <a href="https://m1h.hashnode.dev/"><strong>Blog / Cyber Range</strong></a> ·
   <a href="https://bugcrowd.com/h/m1h"><strong>Bugcrowd</strong></a> ·
   <a href="https://tryhackme.com/p/WIZ.ZERO"><strong>TryHackMe</strong></a> ·
-  <a href="https://x.com/Zu_wardo"><strong>X / @Zu_wardo</strong></a>
 </p>
