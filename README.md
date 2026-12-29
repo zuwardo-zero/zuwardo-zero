@@ -2,12 +2,14 @@
 
 I am **Zuwardo Zero** (*m1h*), an AI red teamer and security researcher. I red team frontier language models at [Gray Swan](https://www.grayswan.ai/), run independent penetration tests and vulnerability research, and build open source security tools. I hold a B.Sc. in Computer Science.
 
+**PROFILES:** [Gray Swan](https://app.grayswan.ai/arena/user/6afbb2558e9b53251d4149c4) · [Blog](https://m1h.hashnode.dev/) · [Bugcrowd](https://bugcrowd.com/h/m1h) · [TryHackMe](https://tryhackme.com/p/WIZ.ZERO)
+
 - **NOW:** AI Red Teamer at Gray Swan (Independent), November 2026 to present
 - **RESEARCH:** Independent Security Researcher, self employed, September 2025 to present
 - **BEFORE:** University IT Support Volunteer, L1/L2 and Network Operations, 2023 to 2024
 - **FOCUS:** AI red teaming, application security, penetration testing, purple team operations and security tooling
 - **GRADUATION THESIS:** Chest X-ray triage model at 94.6% accuracy, cutting review time from 5 minutes to 5 seconds
-  
+
 ## 02 // FIELD RECORD
 
 | WORK | RESULT |
@@ -38,8 +40,3 @@ I am **Zuwardo Zero** (*m1h*), an AI red teamer and security researcher. I red t
   <img src="assets/footer.svg" alt="Have a system worth testing? Open to security roles, research collaborations and red team exercises. Blog at m1h.hashnode.dev." width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://m1h.hashnode.dev/"><strong>Blog / Cyber Range</strong></a> ·
-  <a href="https://bugcrowd.com/h/m1h"><strong>Bugcrowd</strong></a> ·
-  <a href="https://tryhackme.com/p/WIZ.ZERO"><strong>TryHackMe</strong></a> ·
-</p>
